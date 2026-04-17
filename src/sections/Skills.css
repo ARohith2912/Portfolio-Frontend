@@ -1,0 +1,77 @@
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #60a5fa;
+}
+
+/* CARD */
+.skill-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 15px 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT 🔥 */
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+}
+
+/* ICON */
+.skill-icon {
+  font-size: 18px;
+}
+
+/* TEXT */
+.skill-name {
+  font-weight: 500;
+}
+
+.skill-percent {
+  color: #60a5fa;
+  font-weight: 500;
+}
+
+/* PROGRESS BAR */
+.progress {
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* ANIMATED BAR 🔥 */
+.animated-bar {
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  border-radius: 10px;
+  width: 0;
+  animation: fillBar 1.5s ease forwards;
+}
+
+/* KEYFRAME */
+@keyframes fillBar {
+  from {
+    width: 0;
+  }
+}
+.skill-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 15px;
+  backdrop-filter: blur(8px);
+}
+
+.progress {
+  height: 8px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+}

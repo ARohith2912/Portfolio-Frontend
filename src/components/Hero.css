@@ -1,0 +1,177 @@
+/* DARK THEME */
+.dark-theme {
+  background: #020617;
+  color: white;
+}
+
+/* LIGHT THEME */
+.light-theme {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #3b82f6;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.6);
+}
+
+/* TEXT */
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-role {
+  color: #60a5fa;
+  margin-top: 10px;
+}
+
+.hero-subtitle {
+  max-width: 600px;
+  margin: 15px auto;
+  color: #94a3b8;
+}
+
+/* BUTTONS */
+.btn-glow {
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 15px #3b82f6;
+}
+
+.btn-outline-glow {
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+  padding: 10px 25px;
+  border-radius: 30px;
+}
+
+.btn-outline-glow:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+/* TOGGLE BUTTON */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.theme-toggle button {
+  background: transparent;
+  border: 1px solid #3b82f6;
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: inherit;
+}
+/* DEFAULT (LIGHT) */
+:root {
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card: #ffffff;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --bg: #020617;
+  --text: #ffffff;
+  --card: #0f172a;
+}
+
+/* APPLY GLOBAL */
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+}
+
+/* TEXT */
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  color: #94a3b8;
+}
+
+/* CARD EXAMPLE */
+.card {
+  background: var(--card);
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+  .profile-img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+}
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.profile-img {
+  width: 250px;
+  border-radius: 50%;
+  border: 3px solid #3b82f6;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #3b82f6;
+}
+
+.hero-role {
+  color: #8b5cf6;
+}
+
+.btn-glow {
+  background: #3b82f6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+}
